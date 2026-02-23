@@ -1,0 +1,12 @@
+{
+  "name": "图表数据",
+  "appid": "__UNI__chart",
+  "description": "UniApp H5 图表示例",
+  "h5": {
+    "template": "index.html",
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    }
+  }
+}
